@@ -1,0 +1,32 @@
+name: isl_translator
+description: Indian Sign Language to Text Translation App
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Camera & Video
+  camera: ^0.10.5+9
+  image_picker: ^1.0.7
+  video_player: ^2.8.2
+
+  # Networking
+  http: ^1.2.0
+
+  # UI
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
